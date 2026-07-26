@@ -1,4 +1,3 @@
-# Pranav Gawai
 *Building products, exploring systems, and learning by shipping.*
 
 <code>💻 Now building: [Auren](https://github.com/pranavgawaii/Auren)</code><br>
