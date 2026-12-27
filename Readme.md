@@ -1,6 +1,6 @@
 *Building products, exploring systems, and learning by shipping.*
 
-<code>💻 Now building: [Auren](https://github.com/pranavgawaii/Auren)</code><br>
+<code>💻 Now building: [Inlay](https://github.com/pranavgawaii/Inlay)</code><br>
 <code>🌐 Portfolio: [Link](https://pranavx.in)</code><br>
 
 <div align="center">
